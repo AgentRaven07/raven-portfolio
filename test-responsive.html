@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Responsive Test - Raven AI Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    body { 
+      padding: 2rem; 
+      background: #060816;
+      color: white;
+    }
+    .test-container {
+      max-width: 400px;
+      margin: 0 auto;
+      border: 2px solid red;
+      padding: 1rem;
+    }
+  </style>
+</head>
+<body>
+  <h2>Mobile Responsive Test (400px wide)</h2>
+  
+  <div class="test-container">
+    <!-- Test the dashboard -->
+    <div class="dashboard glass">
+      <div class="dashboard-header">
+        <span class="dot red"></span>
+        <span class="dot yellow"></span>
+        <span class="dot green"></span>
+      </div>
+
+      <div class="workflow-top">
+        <div class="workflow-badge">
+          <i class="fa-solid fa-bolt"></i>
+          AI Automation Active
+        </div>
+        <div class="workflow-status">
+          <span></span>
+          Running Smoothly
+        </div>
+      </div>
+
+      <div class="automation-flow">
+        <div class="flow-box">
+          <i class="fa-solid fa-laptop-code"></i>
+          <h4>Website Lead</h4>
+        </div>
+        <div class="flow-arrow">
+          <i class="fa-solid fa-arrow-right"></i>
+        </div>
+        <div class="flow-box">
+          <i class="fa-brands fa-whatsapp"></i>
+          <h4>AI Qualification</h4>
+        </div>
+        <div class="flow-arrow">
+          <i class="fa-solid fa-arrow-right"></i>
+        </div>
+        <div class="flow-box">
+          <i class="fa-solid fa-database"></i>
+          <h4>CRM Update</h4>
+        </div>
+      </div>
+
+      <div class="workflow-stats">
+        <div class="mini-stat">
+          <span>Leads Automated</span>
+          <strong>2,847+</strong>
+        </div>
+        <div class="mini-stat">
+          <span>Response Time</span>
+          <strong>~5 Sec</strong>
+        </div>
+        <div class="mini-stat">
+          <span>Workflow Accuracy</span>
+          <strong>98%</strong>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/js/all.min.js"></script>
+</body>
+</html>
